@@ -1,3 +1,4 @@
+
 version: '2.1'
 services:
   artifactory-db:
@@ -16,7 +17,6 @@ services:
       nofile:
         soft: 32000
         hard: 40000
-
   artifactory:
     image: pankajpandey9/artifactory_mysql_jar_5_1_45:1.0
     container_name: artifactory-con
